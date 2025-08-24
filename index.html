@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Counter using DOM</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+      margin-top: 50px;
+    }
+    #count {
+      font-size: 2rem;
+      margin: 20px 0;
+    }
+    #error {
+      color: red;
+      font-size: 1rem;
+      margin: 10px 0;
+      display: none;
+    }
+    button {
+      padding: 10px 20px;
+      margin: 5px;
+      font-size: 1rem;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+    #increment { background-color: #4CAF50; color: white; }
+    #decrement { background-color: #f44336; color: white; }
+    #clear { background-color: #555; color: white; display: none; }
+  </style>
+</head>
+<body>
+
+  <h1>Counter using DOM</h1>
+  <div id="count">0</div>
+  <div id="error">Cannot go below 0</div>
+
+  <button id="decrement">Decrement</button>
+  <button id="increment">Increment</button>
+  <button id="clear">Clear</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
